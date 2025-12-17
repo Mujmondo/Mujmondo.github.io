@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>voltix</title>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      charset="UTF-8"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"
+    />
+    <script type="module" crossorigin src="/assets/index-CJaLLiqa.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B9DdkD_M.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      const openMenu = document.getElementById("openMenu");
+      const closeMenu = document.getElementById("closeMenu");
+      const menu = document.getElementById("menu");
+      const section = document.getElementById("section");
+
+      openMenu.addEventListener("click", () => {
+        menu.classList.remove("max-md:w-0");
+        menu.classList.add("max-md:w-full");
+        section.classList.add("overflow-hidden");
+      });
+
+      closeMenu.addEventListener("click", () => {
+        menu.classList.remove("max-md:w-full");
+        menu.classList.add("max-md:w-0");
+        section.classList.remove("overflow-hidden");
+      });
+    </script>
+  </body>
+</html>
